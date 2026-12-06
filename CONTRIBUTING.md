@@ -2,7 +2,7 @@
 
 You would like to see a feature implemented or a bug fixed in Greentea OS? Great! Contributions to Greentea OS are highly appreciated, be it in the form of general ideas, concrete suggestions, videos or code patches.
 
-Code contributions are accepted via `.zip` sent to the relevant Discord channel.
+Code contributions are also accepted via `.zip` sent to the relevant Discord channel.
 
 The changes will be carefully reviewed, altered and incorporated in a way that fits the project.
 This process is complex and time consuming, so **please send only pieces of very high value**.
